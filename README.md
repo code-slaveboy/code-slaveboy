@@ -113,11 +113,11 @@ Shell    ██████████████░░░░░░░░░�
 ✍️ **[light.sakurafishermua.top](https://light.sakurafishermua.top)**
 
 <!-- BLOG:START -->
+- [专题十六 中值定理证明](https://light.sakurafishermua.top/post/20261203-mean-value-theorems/)
 - [专题十五 不等式证明](https://light.sakurafishermua.top/post/20261130-inequality-proof/)
 - [专题十四 方程与函数零点](https://light.sakurafishermua.top/post/20261130-equation-zeros/)
 - [专题十三 渐近线与曲率](https://light.sakurafishermua.top/post/20261129-asymptote-curvature/)
 - [专题十二 曲线的凹凸性与拐点](https://light.sakurafishermua.top/post/20261129-concavity-inflection/)
-- [专题十一 函数的单调性、极值与最值](https://light.sakurafishermua.top/post/20261126-monotonicity-extrema/)
 <!-- BLOG:END -->
 
 > *博客文章通过 GitHub Action 自动同步更新 ⚡*

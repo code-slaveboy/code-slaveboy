@@ -113,11 +113,11 @@ Shell    ██████████████░░░░░░░░░�
 ✍️ **[light.sakurafishermua.top](https://light.sakurafishermua.top)**
 
 <!-- BLOG:START -->
+- [专题十八 不定积分与定积分的计算](https://light.sakurafishermua.top/post/20261205-integral-computation-18/)
+- [专题十七 不定积分与定积分的概念](https://light.sakurafishermua.top/post/20261205-integral-concepts-17/)
 - [专题十六 中值定理证明](https://light.sakurafishermua.top/post/20261203-mean-value-theorems/)
 - [专题十五 不等式证明](https://light.sakurafishermua.top/post/20261130-inequality-proof/)
 - [专题十四 方程与函数零点](https://light.sakurafishermua.top/post/20261130-equation-zeros/)
-- [专题十三 渐近线与曲率](https://light.sakurafishermua.top/post/20261129-asymptote-curvature/)
-- [专题十二 曲线的凹凸性与拐点](https://light.sakurafishermua.top/post/20261129-concavity-inflection/)
 <!-- BLOG:END -->
 
 > *博客文章通过 GitHub Action 自动同步更新 ⚡*

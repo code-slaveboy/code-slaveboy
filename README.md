@@ -113,7 +113,7 @@ Shell    ██████████████░░░░░░░░░�
 ✍️ **[light.sakurafishermua.top](https://light.sakurafishermua.top)**
 
 <!-- BLOG:START -->
-- [数据结构·线性表：第二章解答题整理（错处已标红）](https://light.sakurafishermua.top/post/20261210-linear-list-answers/)
+- [数据结构题集：解答题与算法题（考卷式作答）](https://light.sakurafishermua.top/post/20261210-datastructure-problems/)
 - [专题十八 不定积分与定积分的计算](https://light.sakurafishermua.top/post/20261205-integral-computation-18/)
 - [专题十七 不定积分与定积分的概念](https://light.sakurafishermua.top/post/20261205-integral-concepts-17/)
 - [专题十六 中值定理证明](https://light.sakurafishermua.top/post/20261203-mean-value-theorems/)

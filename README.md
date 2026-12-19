@@ -113,11 +113,11 @@ Shell    ██████████████░░░░░░░░░�
 ✍️ **[light.sakurafishermua.top](https://light.sakurafishermua.top)**
 
 <!-- BLOG:START -->
+- [英语二小作文骨架：七类信件的首段与结尾（附五篇自写范文）](https://light.sakurafishermua.top/post/20261219-english2-letter-skeleton/)
+- [英语二大作文骨架：图表作文三段模板（附两篇自写范文）](https://light.sakurafishermua.top/post/20261219-english2-essay-skeleton/)
 - [数据结构题集：解答题与算法题（考卷式作答）](https://light.sakurafishermua.top/post/20261210-datastructure-problems/)
 - [专题十八 不定积分与定积分的计算](https://light.sakurafishermua.top/post/20261205-integral-computation-18/)
 - [专题十七 不定积分与定积分的概念](https://light.sakurafishermua.top/post/20261205-integral-concepts-17/)
-- [专题十六 中值定理证明](https://light.sakurafishermua.top/post/20261203-mean-value-theorems/)
-- [专题十五 不等式证明](https://light.sakurafishermua.top/post/20261130-inequality-proof/)
 <!-- BLOG:END -->
 
 > *博客文章通过 GitHub Action 自动同步更新 ⚡*
